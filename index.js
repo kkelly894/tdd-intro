@@ -73,7 +73,11 @@ export function near100(n, distance) {
  * isMultiple35(7); // false
  */
 export function isMultiple35(n) {
-  /* TODO */
+  if (num % 3 === 0 || num % 5 === 0) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -108,7 +112,13 @@ export function shareLastDigit(num1, num2) {
  * isColdAndHot(10, 50); // false
  */
 export function isColdAndHot(temp1, temp2) {
-  /* TODO */
+  if (temp1 < 0 && temp2 > 100) {
+    return true;
+  } else if (temp1 > 100 && temp2 < 0) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
