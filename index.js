@@ -56,7 +56,11 @@ export function makes10(num1, num2) {
  * near100(105, 10); // true
  */
 export function near100(n, distance) {
-  /* TODO */
+  if (Math.abs(n - 100) <= distance) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -95,7 +99,13 @@ export function isMultiple35(n) {
  * shareLastDigit(10, 21); // false
  */
 export function shareLastDigit(num1, num2) {
-  /* TODO */
+  num1 = num1 % 10;
+  num2 = num2 % 10;
+  if (num1 === num2) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -176,7 +186,13 @@ export function makeSLS(str1, str2) {
  * canEnterClub(5, 5); // 1
  */
 export function canEnterClub(you, date) {
-  /* TODO */
+  if (you <= 2 || date <= 2) {
+    return 0;
+  } else if (you >= 8 || date >= 8) {
+    return 2;
+  } else {
+    return 1;
+  }
 }
 
 /**
@@ -197,5 +213,13 @@ export function canEnterClub(you, date) {
  * shouldAnswerPhone(true, true, false); // true
  */
 export function shouldAnswerPhone(isMorning, isBoss, isAsleep) {
-  /* TODO */
+  if (isAsleep) {
+    return false;
+  } else if (isMorning && isBoss) {
+    return true;
+  } else if (isMorning && !isBoss) {
+    return false;
+  } else {
+    return true;
+  }
 }
